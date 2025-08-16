@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'iransans';
+    src: url(font/IRANSans.eot) format(eot);
+    src: url(../font/IRANSans.woff) format(woff);
+}
+body{
+      font-family: 'iransans', sans-serif;
+}

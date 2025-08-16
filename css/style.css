@@ -1,0 +1,108 @@
+body {
+    font-family: 'iransans', sans-serif;
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+}
+
+.container {
+    direction: rtl;
+    font-size: 14.4px; /* 0.9rem = 0.9 * 16px */
+}
+
+.content {
+    max-width: 75%;
+    margin-right: 0;
+    margin-left: auto;
+    padding: 20px;
+    text-align: right;
+}
+
+.header h3 {
+    text-align: right;
+    margin: 32px 16px; /* 2rem = 32px, 1rem = 16px */
+    font-size: 24px; /* 1.5rem = 24px */
+}
+
+.secend-header {
+    background-color: rgb(236, 231, 224);
+    border-radius: 15px;
+    padding: 16px; /* 1rem = 16px */
+    margin: 16px 0; /* 1rem = 16px */
+}
+
+.text-secend-header {
+    font-size: 16px; /* 1rem = 16px */
+    text-align: justify;
+}
+
+.content-text {
+    margin: 16px 0; /* 1rem = 16px */
+    font-size: 15.2px; /* 0.95rem = 0.95 * 16px */
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.input-grup {
+    display: flex;
+    justify-content: flex-end;
+    margin: 16px 0; /* 1rem = 16px */
+    flex-wrap: wrap;
+}
+
+.text-input {
+    border: 1px solid #ccc;
+    border-left: none;
+    border-radius: 6px 0 0 6px;
+    padding: 8px; /* 0.5rem = 8px */
+    width: 250px;
+    max-width: 100%;
+    transition: border-color 0.3s ease;
+}
+
+.text-input:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 3px rgba(74, 144, 226, 0.5);
+    outline: none;
+}
+
+.btn-input {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    padding: 8px 16px; /* 0.5rem 1rem */
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-input:hover {
+    background-color: #357ab8;
+}
+
+.gallery img {
+    border-radius: 8px;
+    transition: transform 0.2s ease-in-out;
+    cursor: pointer;
+    width: 100%;
+    height: auto;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+}
+
+.row-gallery {
+    background-color: #fff2e6ae;
+    border-radius: 30px;
+}
+
+.img {
+    border-radius: 30px !important;
+}
+
+#lg-outer-1 {
+    direction: ltr !important;
+    text-align: left;
+}
